@@ -1,2 +1,1 @@
-yandex.com, 338840005, DIRECT
-79dbb34c8f81cbf6
+yandex.com, 338840005, DIRECT, 79dbb34c8f81cbf6
